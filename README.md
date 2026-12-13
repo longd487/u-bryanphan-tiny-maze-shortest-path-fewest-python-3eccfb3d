@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/badge.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d) [![rank](https://make.fun/longd487/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d) [![reward](https://make.fun/longd487/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+# Maze
+<sub>Entered on make.fun — [bounty](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)</sub>
